@@ -9,6 +9,8 @@ from app.api.routes import router
 from app.core.response import setup_exception_handlers
 
 
+import utils.transport
+import utils.session
 # ============================================================
 # LOGGING
 # ============================================================
